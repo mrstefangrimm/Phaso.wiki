@@ -5,18 +5,18 @@ The current phantoms are: Marker X-Ray Imaging Phantom (GRIS5A), Liver X-Ray Ima
 The software platform supports all phantoms and in different [configurations](https://github.com/mrstefangrimm/Phaso/wiki/Configurations).
 
 
-
-## Motion Phantom API
+## API Developer Guide
 
 The motion phantom application (mophapp) is a software that runs on a Arduino micro controller. The communication runs on the Serial interface. The commands in direction of the phantom are binary and in direction the application in ASCII. 
 
-=> [Serial Interface API](https://github.com/mrstefangrimm/Phaso/wiki/UART-API)
+=> [API](https://github.com/mrstefangrimm/Phaso/wiki/API-Developer-Guide)
 
-## Motion Phantom Command Line (documentation pending)
 
-It shall be possible to send commands from a terminal such as xTerm. Currently the terminal can be used to receive/display the phantoms output (which is ASCII and therefore human readable).
+## Command Line Guide
 
-The idea currently is that the HEX values from the API commands are used. E.g. 0x23 to receive the software version.
+It is also possible to connect with a Termial emulation program (PuTTY, YAT) or a PowerShell script.
+
+=> [Terminal](https://github.com/mrstefangrimm/Phaso/wiki/Command-Line-Guide)
 
 
 
