@@ -28,6 +28,7 @@ To leave the Terminal mode, you may reset the micro controller (hard reset) or u
 Enter terminal mode:
 
 > **'**
+> 
 > EnterStateTextMode
 
 These commands give you the information which software configuration is installed:
@@ -133,6 +134,7 @@ Example:
 >**x13**
 >
 >|k841|
+
 
 
 
