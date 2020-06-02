@@ -1,4 +1,4 @@
-# Mophapp Serial Interface API
+# API Developer Guide
 
 The communication to the phantom is binary and from the phantom is ASCII.
 
