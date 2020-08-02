@@ -121,7 +121,7 @@ Legend: "-" : not used, "..." as already defined
 | 81   | 51   | 0    | 1    | 0    | 1    | 0    | RLL         | Right Lower Left step   | RL       | Right Left   | LOL      | Lower Left   |
 | 89   | 59   | 0    | 1    | 0    | 1    | 1    | RLT         | Right Lower Top step    | RT       | Right Top    | LOT      | Lower Top    |
 | 97   | 61   | 0    | 1    | 1    | 0    | 0    | RUR         | Right Upper Right step  | -        | -            | -        | -            |
-|      | 69   | 0    | 1    | 1    | 0    | 1    | RUL         | Right Upper Left step   | -        | -            | -        | -            |
+| 105  | 69   | 0    | 1    | 1    | 0    | 1    | RUL         | Right Upper Left step   | -        | -            | -        | -            |
 | 113  | 71   | 0    | 1    | 1    | 1    | 0    | RUT         | Right Upper Top step    | -        | -            | -        | -            |
 | 121  | 79   | 0    | 1    | 1    | 1    | 1    | RUB         | Right Upper Bottom step | -        | -            | -        | -            |
 | 129  | 81   | 1    | 0    | 0    | 0    | 0    | FP4         | step size 4             | -        | -            | -        | -            |
