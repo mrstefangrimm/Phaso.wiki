@@ -143,9 +143,9 @@ Legend: "-" : not used, "..." as already defined
 
 #### Absolute Position
 
-| Dec  | Hex  | 7 - 3  | 2    | 1    | 0    | Name  | Description      |
-| ---- | ---- | ------ | ---- | ---- | ---- | ----- | ---------------- |
-|      |      | 0 - 31 | 0    | 1    | 0    | count | Number of servos |
+| Dec      | Hex     | 7 - 3  | 2    | 1    | 0    | Name  | Description                          |
+| -------- | ------- | ------ | ---- | ---- | ---- | ----- | ------------------------------------ |
+| 2,...,95 | 2,..,5F | 0 - 31 | 0    | 1    | 0    | count | Number of position data words (0-31) |
 
 ##### Position Data Word
 
